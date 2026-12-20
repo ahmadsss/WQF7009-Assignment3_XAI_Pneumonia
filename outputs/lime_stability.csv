@@ -1,0 +1,5 @@
+case,outcome,predicted,seeds,rank_corr_mean,rank_corr_min,top10_overlap_mean,top10_overlap_min,chance_overlap,coef_sd_over_top
+C1,TN,NORMAL,5,0.905,0.883,8.7,8,1.1,0.048
+C2,TP,PNEUMONIA,5,0.938,0.921,8.8,8,1.1,0.05
+C3,FP,PNEUMONIA,5,0.904,0.885,8.2,7,1.1,0.099
+C4,FN,NORMAL,5,0.922,0.89,7.1,6,1.1,0.085

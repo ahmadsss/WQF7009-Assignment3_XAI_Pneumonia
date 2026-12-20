@@ -1,0 +1,5 @@
+case,outcome,predicted,region_pct,P_before,P_after,drop_hot,drop_random_mean,drop_random_p95,hot_larger_than_random_pct
+C1,TN,NORMAL,3.9,0.0,0.0013,6.37,1.71,4.19,98
+C2,TP,PNEUMONIA,3.7,1.0,1.0,3.62,0.54,1.93,100
+C3,FP,PNEUMONIA,8.4,0.9989,0.9393,4.11,-0.13,1.19,100
+C4,FN,NORMAL,6.2,0.0279,0.0809,1.12,1.15,2.31,47

@@ -1,0 +1,5 @@
+case,outcome,predicted,superpixels,spearman,top10_overlap,chance_overlap,gradcam_frame_share,lime_frame_share,same_top1,lime_R2
+C1,TN,NORMAL,94,0.482,6,1.1,0.234,0.331,True,0.632
+C2,TP,PNEUMONIA,90,0.163,5,1.1,0.479,0.782,True,0.765
+C3,FP,PNEUMONIA,94,0.32,2,1.1,0.481,0.747,False,0.421
+C4,FN,NORMAL,93,0.372,1,1.1,0.184,0.244,False,0.455
