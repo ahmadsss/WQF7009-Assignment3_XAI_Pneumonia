@@ -6,7 +6,7 @@ with three ImageNet-pretrained CNNs (VGG16, MobileNetV2, DenseNet121), compared 
 methods applied to VGG16: Grad-CAM and LIME (both implemented in the notebook, without an XAI library).
 
 - `Assignment3_XAI_Pneumonia_run2_final.ipynb`: the executed Colab notebook (Section 0, Tasks 1 to 6, appendix cell).
-- `outputs/`: files the notebook writes to `/content` on Colab: `ckpt/` (trained weights), `manifest.csv`
+- `outputs_and_model_weights/`: files the notebook writes to `/content` on Colab: `ckpt/` (trained weights), `manifest.csv`
   (patient-grouped split), `predictions_test.csv`, the figures (`figure*.png`), heatmap arrays (`*.npz`) and the
   result tables (`*.csv`).
 
